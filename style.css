@@ -1,0 +1,127 @@
+body{
+    background-color: rgb(190, 237, 237);
+    color: #e0fbfc;
+    font-family: 'Comic Neue', cursive, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+body {
+    cursor: url('cursors/miku_normal.cur'), auto;
+}
+
+p, h1, h2, h3, marquee, .tiny-text {
+    cursor: url('cursors/miku_text.cur'), text;
+}
+
+a, button, main > div > div {
+    cursor: url('cursors/miku_select.cur'), pointer;
+}
+
+.page{
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color:rgb(78, 194, 194);
+    border: 4px double #00bcd4;
+}
+
+header{
+    text-align:center;
+    margin-bottom: 20px;
+}
+
+.tiny-text{
+    font-family: 'VT323', monospace;
+    font-size: 18px;
+    color: #ba3578;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h2{
+    font-family: 'Press Start 2P', monospace;
+    color:aquamarine;
+    font-size: 20px;
+    line-height: 1.5;
+    text-shadow: 2px 2px #bf0c66;
+}
+
+.rainbow-line{
+    height: 4px;
+    margin: 15px 0;
+    background: linear-gradient(90deg, #BD066B,#F3138F,#F357AE,#F698CC);
+}
+
+marquee{
+    font-family: 'VT323', 'MS PGothic', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+    font-size: 20px;
+    background-color: #19ffd1;
+    color: #ff5aba;
+    padding: 6px 0;
+    border: 2px dashed #ff66b2;
+}
+
+.welcome{
+    text-align: center;
+    background-color: #f72585;
+    border: 2px solid #480ca8;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+main h3{
+    font-family: 'VT323', 'MS PGothic', 'Hiragino Kaka Gothic ProN', 'Meiryo', sans-serif;
+    font-size: 22px;
+}
+
+main img {
+    aspect-ratio: 9/16;
+    object-fit: none;
+    border-bottom: 2px solid #107380;
+}
+
+@media (max-width: 900px) {
+    main > div {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (max-width: 550px) {
+    main > div {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+main img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+main img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+main > div {
+    align-items: start;
+}
+
+main > div > div p {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+main > div > div:hover p {
+    max-height: 500px;
+    opacity: 1;
+}
+
+button {
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 4px 0px hotpink;
+}
